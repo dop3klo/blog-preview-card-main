@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Figtree', sans-serif;
+    background-color:hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background-color: white;
+    width: 320px;
+    overflow: hidden;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    box-shadow: 8px 8px black;
+}
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px ;
+    margin: 0 0 15px;
+
+}
+.len {
+    background-color: hsl(47, 88%, 63%);
+    display: inline-block;
+    padding: 7px;
+    border-radius: 5px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+}
+.pub{
+    margin: 0 0 10px;
+
+}
+.mean{
+    font-weight: 200;
+    margin: 0 0 17px;
+}
+.gay{
+    width: 20px;
+}
+.greg{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    width: 120px;
+}
+.gg{
+    font-weight: 800;
+}
+p {
+    font-size: 16px;
+}
+h2{
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+h2:hover{
+    color:  hsl(47, 88%, 63%) ;
+}
+@media(max-width:375px){
+    .container{
+        margin: 0 10px 0 10px;
+    }
+}
